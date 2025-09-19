@@ -1,0 +1,13 @@
+:root {
+    --primary: #3b82f6; /* default blue */
+}
+
+.theme-red {
+    --primary: #ef4444;
+}
+.theme-green {
+    --primary: #22c55e;
+}
+.theme-purple {
+    --primary: #a855f7;
+}

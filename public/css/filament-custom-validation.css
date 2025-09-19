@@ -1,0 +1,127 @@
+/* Custom jQuery Validation Styles for Filament */
+
+/* Completely hide Filament's built-in validation messages */
+.filament-forms-field-wrapper-error,
+.filament-forms-field-wrapper-error-message,
+.filament-forms-field-wrapper-error-text,
+.fi-fo-field-wrp-error,
+.fi-fo-field-wrp-error-message,
+.fi-fo-field-wrp-error-text {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Error state styling */
+.filament-forms-field-wrapper.has-error .filament-forms-text-input,
+.filament-forms-field-wrapper.has-error .filament-forms-textarea,
+.filament-forms-field-wrapper.has-error .filament-forms-select {
+    border-color: #dc2626 !important;
+    box-shadow: 0 0 0 1px #dc2626 !important;
+    background-color: #fef2f2 !important;
+}
+
+.filament-forms-field-wrapper.has-error .filament-forms-field-wrapper-label {
+    color: #dc2626 !important;
+    font-weight: 600 !important;
+}
+
+/* Success state styling */
+.filament-forms-field-wrapper.has-success .filament-forms-text-input,
+.filament-forms-field-wrapper.has-success .filament-forms-textarea,
+.filament-forms-field-wrapper.has-success .filament-forms-select {
+    border-color: #059669 !important;
+    box-shadow: 0 0 0 1px #059669 !important;
+    background-color: #f0fdf4 !important;
+}
+
+.filament-forms-field-wrapper.has-success .filament-forms-field-wrapper-label {
+    color: #059669 !important;
+    font-weight: 600 !important;
+}
+
+/* Custom validation error messages */
+.custom-validation-error {
+    color: #dc2626 !important;
+    font-size: 0.875rem !important;
+    margin-top: 0.5rem !important;
+    display: block !important;
+    font-weight: 500 !important;
+    line-height: 1.25rem !important;
+    position: relative !important;
+    padding-left: 1.5rem !important;
+}
+
+.custom-validation-error::before {
+    content: "⚠" !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    color: #dc2626 !important;
+    font-size: 1rem !important;
+}
+
+/* Focus state improvements */
+.filament-forms-field-wrapper input:focus,
+.filament-forms-field-wrapper textarea:focus,
+.filament-forms-field-wrapper select:focus {
+    outline: none !important;
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 1px #3b82f6 !important;
+}
+
+/* Animation for validation states */
+.filament-forms-field-wrapper {
+    transition: all 0.2s ease-in-out !important;
+}
+
+/* Custom validation icon */
+.custom-validation-error::after {
+    content: "" !important;
+    position: absolute !important;
+    right: 0 !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 16px !important;
+    height: 16px !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23dc2626' viewBox='0 0 20 20'%3E%3Cpath fill-rule='evenodd' d='M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7 4a1 1 0 11-2 0 1 1 0 012 0zm-1-9a1 1 0 00-1 1v4a1 1 0 102 0V6a1 1 0 00-1-1z' clip-rule='evenodd' /%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-size: contain !important;
+}
+
+/* Success validation icon */
+.filament-forms-field-wrapper.has-success .custom-validation-error::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23059669' viewBox='0 0 20 20'%3E%3Cpath fill-rule='evenodd' d='M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z' clip-rule='evenodd' /%3E%3C/svg%3E") !important;
+}
+
+/* Form submission button styling */
+.filament-forms-submit-button:disabled {
+    opacity: 0.6 !important;
+    cursor: not-allowed !important;
+}
+
+/* Loading state for remote validation */
+.filament-forms-field-wrapper.validating {
+    position: relative !important;
+}
+
+.filament-forms-field-wrapper.validating::after {
+    content: "" !important;
+    position: absolute !important;
+    right: 8px !important;
+    top: 50% !important;
+    transform: translateY(-50%) !important;
+    width: 16px !important;
+    height: 16px !important;
+    border: 2px solid #e5e7eb !important;
+    border-top: 2px solid #3b82f6 !important;
+    border-radius: 50% !important;
+    animation: spin 1s linear infinite !important;
+}
+
+@keyframes spin {
+    0% { transform: translateY(-50%) rotate(0deg); }
+    100% { transform: translateY(-50%) rotate(360deg); }
+} 

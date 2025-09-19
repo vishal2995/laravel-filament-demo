@@ -1,0 +1,48 @@
+/* Filament Validation Styles */
+
+/* Error styling */
+.filament-forms-field-wrapper.has-error .filament-forms-text-input,
+.filament-forms-field-wrapper.has-error .filament-forms-textarea,
+.filament-forms-field-wrapper.has-error .filament-forms-select {
+    border-color: #dc2626 !important;
+    box-shadow: 0 0 0 1px #dc2626 !important;
+}
+
+.filament-forms-field-wrapper.has-error .filament-forms-field-wrapper-label {
+    color: #dc2626 !important;
+}
+
+/* Validation error messages */
+.validation-error {
+    color: #dc2626;
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+    display: block;
+    font-weight: 500;
+}
+
+/* Success styling */
+.filament-forms-field-wrapper.has-success .filament-forms-text-input,
+.filament-forms-field-wrapper.has-success .filament-forms-textarea,
+.filament-forms-field-wrapper.has-success .filament-forms-select {
+    border-color: #059669 !important;
+    box-shadow: 0 0 0 1px #059669 !important;
+}
+
+/* Remove default Filament validation messages */
+.filament-forms-field-wrapper-error {
+    display: none !important;
+}
+
+/* Custom validation message positioning */
+.validation-error {
+    position: relative;
+    padding-left: 1rem;
+}
+
+.validation-error::before {
+    content: "⚠";
+    position: absolute;
+    left: 0;
+    color: #dc2626;
+} 
